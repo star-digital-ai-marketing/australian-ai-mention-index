@@ -1,0 +1,18 @@
+field_or_term,definition
+edition,The Index edition the row belongs to. 2026-12 pilot is the exploratory December 2026 collection.
+table,The section of the aggregate file: collection (what was gathered); coverage (records by product); source features (features explicitly recorded in source notes); completeness (how complete the source record is).
+measure,What is being counted in the row.
+group,The product group or record set the count applies to.
+count,The number of answer records meeting the measure.
+denominator,The record set the count should be read against. Blank where the row is itself a total or a coverage count.
+notes,Conditions that must stay with the figure when it is quoted.
+response record,One saved answer from one product to one question on 5 December 2026.
+eligible nonbrand record,A response record whose question did not name the publisher's business. The 26 eligible records form the discovery sample.
+branded accuracy check,A question that named the publisher's business to check its description. Excluded from discovery counts.
+list or directory source,A source the log explicitly described as a list or a directory. A domain that only sounded like a comparison site was left unclassified.
+business profile card,A business profile card displayed in the answer as recorded in the log.
+paid placement,An advertising appearance the log recorded separately from organic business names.
+blank source field,A record with no source detail captured. Treated as missing data and never as zero sources.
+overlap,Source features can occur together in one record. Rows are not added together as a total of unique answers or citations.
+licence,The original aggregate tables and this data dictionary are licensed under Creative Commons Attribution 4.0 International (https://creativecommons.org/licenses/by/4.0/). Credit Star Digital AI Marketing; identify the edition; link to the licence; indicate any changes. Third party answers; source pages; screenshots and the private response log are not covered.
+source,Star Digital AI Marketing. Australian AI Mention Index: December 2026 Pilot. https://stardigital.com.au/ai-search/ai-mention-index/2026-12/

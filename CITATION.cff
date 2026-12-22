@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+type: dataset
+title: "Australian AI Mention Index: December 2026 Pilot (aggregate data)"
+version: "2026-12 pilot"
+date-released: 2026-12-15
+doi: 10.5281/zenodo.25216924
+url: "https://stardigital.com.au/ai-search/ai-mention-index/2026-12/"
+license: CC-BY-4.0
+authors:
+  - family-names: Fuller
+    given-names: Ross
+    affiliation: Star Digital AI Marketing

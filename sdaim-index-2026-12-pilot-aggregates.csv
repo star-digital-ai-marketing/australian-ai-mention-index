@@ -1,0 +1,19 @@
+edition,table,measure,group,count,denominator,notes
+2026-12 pilot,collection,response records in the log,All products,27,,Collected 5 December 2026 from one Chrome browser in Melbourne
+2026-12 pilot,collection,branded accuracy check records excluded from discovery,All products,1,27,Question explicitly named the publisher's business
+2026-12 pilot,collection,eligible nonbrand discovery records,All products,26,27,
+2026-12 pilot,collection,distinct verbatim question texts,All products,20,,Seven wordings were used once in two different products
+2026-12 pilot,collection,within-product repeat runs,All products,0,,Each question was asked once within a given product
+2026-12 pilot,coverage,response records,Microsoft Copilot through Bing,13,,
+2026-12 pilot,coverage,eligible nonbrand records,Microsoft Copilot through Bing,12,,
+2026-12 pilot,coverage,response records,Google AI Mode,13,,
+2026-12 pilot,coverage,eligible nonbrand records,Google AI Mode,13,,
+2026-12 pilot,coverage,response records,ChatGPT with web search,1,,
+2026-12 pilot,coverage,eligible nonbrand records,ChatGPT with web search,1,,
+2026-12 pilot,source features,records with at least one list or directory source,Eligible records,6,26,Two explicitly described list records and four directory records; features overlap and are not additive
+2026-12 pilot,source features,records with business profile cards,Eligible records,2,26,Both in the Google AI Mode group
+2026-12 pilot,source features,records with a case study reference,Eligible records,1,26,From the single ChatGPT web search record
+2026-12 pilot,source features,records with a press release wire source,Eligible records,1,26,
+2026-12 pilot,source features,records with a paid placement distinguished from organic business names,Eligible records,1,26,Record kept in the denominator; paid appearance excluded from organic counts
+2026-12 pilot,completeness,records with a populated source field,Eligible records,21,26,Populated fields are summaries; not complete transcripts or citation exports
+2026-12 pilot,completeness,records with a blank source field,Eligible records,5,26,All in the Google AI Mode group; treated as missing capture detail
